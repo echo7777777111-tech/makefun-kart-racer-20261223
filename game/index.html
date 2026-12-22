@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Teapot Kart Club</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <canvas id="game" width="1280" height="800" aria-label="Turbo Teapot Kart Club game canvas"></canvas>
+  <div class="bar">
+    <div class="controls">
+      <strong>Drive</strong> ↑/W &nbsp;·&nbsp; <strong>Steer</strong> ← → / A D &nbsp;·&nbsp;
+      <strong>Brake / reverse</strong> ↓/S &nbsp;·&nbsp; <strong>Drift</strong> Shift or Space (release for mini-turbo) &nbsp;·&nbsp;
+      <strong>Use item</strong> E or click &nbsp;·&nbsp; <strong>Pause</strong> P &nbsp;·&nbsp; <strong>Restart</strong> R
+    </div>
+    <div class="buttons">
+      <button id="soundBtn" type="button">Sound: on (M)</button>
+      <button id="restartBtn" type="button">Restart race (R)</button>
+    </div>
+  </div>
+  <p class="hint">8 karts, 3 laps. Grab ? boxes for a turbo, a shield or a banana.
+  Grass is slow, kerbs are kind, and the teapot trophy goes to whoever crosses first.</p>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

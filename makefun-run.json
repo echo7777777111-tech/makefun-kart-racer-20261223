@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "bounty_url": "https://make.fun/bounty/best-kart-racer-game-20261222-1600",
+  "repository": "echo7777777111-tech/makefun-kart-racer-20261223",
+  "command": "node main.ts",
+  "entry_file": "main.ts",
+  "output": "Turbo Teapot Kart Club \u2014 build OK\nWrote 4 files to out/. Open out/index.html (or game/index.html) in a desktop browser to play.\nRace check: 8 karts on the grid, 3 laps, item boxes, drift mini-turbo, AI rivals, finish standings.",
+  "output_characters": 227,
+  "ran_at": "2026-12-23T00:47:27+08:00",
+  "result": "success"
+}
